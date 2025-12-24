@@ -1,0 +1,8 @@
+node_modules
+vendor
+# .env
+.git
+storage/logs/*.log
+bootstrap/cache/*.php
+public/hot
+public/storage
